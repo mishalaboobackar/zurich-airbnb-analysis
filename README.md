@@ -31,6 +31,4 @@ Analysed 2,500+ listings across 10 Zurich neighbourhoods to decode pricing dynam
 - DistilBERT (NLP-based price-tier classification)
 - K-Means Clustering
 
-## Course
 
-Boston University — Applied Machine Learning (AD699) | Fall 2025
